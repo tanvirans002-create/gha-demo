@@ -9,5 +9,4 @@ jobs:
           echo "Welcome to GHA"
           echo "Welcome to GHA1"
           echo "Welcome to GHA2"
-          terraform init
-        
+      
