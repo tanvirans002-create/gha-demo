@@ -1,5 +1,14 @@
 name: Hello World
-on: push
+on: 
+# on : ["push", "pull_request"] ............. for multiple event based triggers
+  push:
+    branches:
+      - main
+      - develop
+      - release/**
+  pull_request:
+    branches:
+      - main 
 jobs: 
   build:
     runs-on: ubuntu-latest
